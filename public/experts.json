@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Green",
+    "specialization": "Indoor Plants & Succulents",
+    "image": "https://randomuser.me/api/portraits/women/21.jpg",
+    "phone": "+1-202-555-0143"
+  },
+  {
+    "id": 2,
+    "name": "David Leaf",
+    "specialization": "Tropical Plants Specialist",
+    "image": "https://randomuser.me/api/portraits/men/15.jpg",
+    "phone": "+1-202-555-0187"
+  },
+  {
+    "id": 3,
+    "name": "Sophia Bloom",
+    "specialization": "Herbs & Edible Plants",
+    "image": "https://randomuser.me/api/portraits/women/33.jpg",
+    "phone": "+1-202-555-0129"
+  },
+  {
+    "id": 4,
+    "name": "Michael Root",
+    "specialization": "Flowering Plants & Orchids",
+    "image": "https://randomuser.me/api/portraits/men/48.jpg",
+    "phone": "+1-202-555-0175"
+  }
+]

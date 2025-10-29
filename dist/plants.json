@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "The Snake Plant (Sansevieria trifasciata) is a highly recommended choice for both beginners and experienced plant owners. Known for its upright, sword-like leaves, it adds a modern, architectural element to any space. It excels as a natural air purifier, actively filtering toxins from indoor air, which is why it’s so popular for bedrooms and offices. It is incredibly hardy and tolerates a wide range of conditions, including low light and infrequent watering, making it exceptionally easy to care for and perfect for busy households. Its resilience and air-cleaning properties make it an ideal, low-maintenance houseplant.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Monstera Deliciosa",
+    "category": "Tropical",
+    "price": 35,
+    "rating": 4.9,
+    "availableStock": 8,
+    "careLevel": "Medium",
+    "description": "The Monstera Deliciosa, or Swiss Cheese Plant, is a truly magnificent tropical specimen that has become an icon of indoor gardening. Its signature feature is the development of large, heart-shaped leaves that naturally form dramatic splits and holes, known as fenestrations, which gives it a unique and striking appearance. This plant instantly elevates the aesthetic of any room, bringing an unmistakable jungle vibe indoors. While it requires a bit more attention than an 'Easy' plant, with bright, indirect light and consistent watering, it will grow into a stunning statement piece that is well worth the medium-level care.",
+    "image": "https://images.squarespace-cdn.com/content/v1/56923fa6a976af0bfc533475/4487beac-be01-4ad5-8133-3276fb81972b/IMG_7938.jpg",
+    "providerName": "Tropical Paradise"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Pothos Golden",
+    "category": "Hanging Plant",
+    "price": 15,
+    "rating": 4.7,
+    "availableStock": 25,
+    "careLevel": "Easy",
+    "description": "The Pothos Golden (Epipremnum aureum) is perhaps one of the most popular and easiest houseplants to grow, beloved for its trailing vines and adaptability. It features beautiful heart-shaped leaves variegated with splashes of yellow and green, adding brightness to any corner. As a hanging plant, it is ideal for bookshelves, high shelves, or hanging baskets where its vines can cascade down dramatically. The Pothos is extremely forgiving and thrives in almost any condition, from low light to bright indirect light, and is tolerant of occasional neglect. It’s a perfect, versatile choice for beginners seeking vibrant greenery.",
+    "image": "https://t4.ftcdn.net/jpg/02/83/99/73/360_F_283997368_c4g1VMWAqqF5JiMtL92sA8xx5ghvpcAI.jpg",
+    "providerName": "GreenLeaf Co."
+  },
+  {
+    "plantId": 4,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Statement Plant",
+    "price": 65,
+    "rating": 4.6,
+    "availableStock": 5,
+    "careLevel": "Hard",
+    "description": "The Fiddle Leaf Fig (Ficus lyrata) is the ultimate statement plant, known for its majestic size and stunning, deep green foliage. It grows into an elegant, tree-like structure, featuring enormous, heavily veined leaves that are uniquely shaped like a violin or fiddle. When cared for properly, it becomes the sophisticated focal point of any large living space, office, or dining room. It is categorized as a Hard care plant because it requires consistent conditions, including ample bright light and careful watering, and does not tolerate sudden changes well. While demanding, its dramatic and high-impact beauty is unmatched once it finds its perfect spot.",
+    "image": "https://gardengoodsdirect.com/cdn/shop/articles/7d6a85e520d8df826a72a02bc6452f8e30b41898.jpg?v=1563407810&width=830",
+    "providerName": "Botanical Heights"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Spider Plant",
+    "category": "Air Purifier",
+    "price": 12,
+    "rating": 4.5,
+    "availableStock": 30,
+    "careLevel": "Easy",
+    "description": "The Spider Plant (Chlorophytum comosum) is a classic, charming, and resilient houseplant that is highly prized for its ease of care and unique growth habit. It features long, arching, ribbon-like leaves, often striped with white, that make it an attractive addition to any room. Its most notable feature is its ability to produce 'spiderettes' or small baby plantlets on long stalks, which can be easily potted to create new plants. Like the Snake Plant, it is also a well-known air purifier. Thriving in a variety of light conditions and very forgiving of watering mistakes, it's an excellent, fast-growing choice for beginners and children.",
+    "image": "https://www.bhg.com/thmb/oDnjlrHprd67aYvinrMfQgVUPtQ=/5332x0/filters:no_upscale():strip_icc()/BHG-spider-plant-c0e0fdd5ec6e4c1588998ce3167f6579.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 28,
+    "rating": 4.8,
+    "availableStock": 15,
+    "careLevel": "Medium",
+    "description": "The Peace Lily (Spathiphyllum) is an exceptionally graceful houseplant celebrated for its dark, glossy green foliage and stunning white blooms. These 'flowers' are actually modified leaves called spathes, giving the plant an elegant, sophisticated appearance. It is an excellent choice for adding a touch of serene beauty to any space, and it also plays a key role as a natural air purifier. The Peace Lily thrives in low-light conditions, making it perfect for interiors with less sun exposure, but it does require consistent moisture. Its dramatic drooping leaves are a clear signal when it needs water, making its care relatively straightforward for a medium-level plant.",
+    "image": "https://media.houseandgarden.co.uk/photos/64677ebe23689cbbe1bbad8f/4:3/w_2859,h_2144,c_limit/492766473",
+    "providerName": "Bloom & Grow"
+  }
+]
